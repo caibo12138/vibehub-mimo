@@ -29,6 +29,14 @@ vibehub/
 │
 ├── components/                   # 通用 UI 组件
 │   ├── ui/                       # shadcn/ui 基础组件
+│   │   ├── button.tsx            # 按钮组件
+│   │   ├── input.tsx             # 输入框组件
+│   │   ├── card.tsx              # 卡片组件
+│   │   ├── badge.tsx             # 标签组件
+│   │   ├── avatar.tsx            # 头像组件
+│   │   ├── tabs.tsx              # 标签页组件
+│   │   ├── sheet.tsx             # 抽屉组件
+│   │   └── separator.tsx         # 分隔线组件
 │   ├── layout/                   # 布局组件（Header / Footer / Sidebar）
 │   ├── demands/                  # 需求模块组件
 │   ├── works/                    # 作品模块组件
